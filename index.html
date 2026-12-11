@@ -262,7 +262,7 @@ footer{padding:48px 0 56px;color:var(--muted);font-size:14px}
 <li>Na de les werk je op maandag ongeveer 3 uur (les tot 13:30), op dinsdag ongeveer 2 uur (les tot 15:30 of 16:00) en op donderdag ongeveer 1 uur (les tot 17:45). De facultatieve studiebegeleiding op dinsdag van 12:30 tot 13:30 is niet ingepland.</li>
 <li>Woensdagen en vrijdagen zijn volle studiedagen. Woensdag 11/11 (Wapenstilstand) was dat ook.</li>
 <li><b>Nieuw in deze versie:</b> door de achterstand zijn de weekends van 12–13/12 en 19–20/12 ingepland, met 3 uur per dag. In de blok en de examenperiode tellen alle dagen mee. Alleen 25/12 en 1/01 zijn helemaal vrij, en 24/12 en 31/12 zijn halve dagen.</li>
-<li>Het Linux-examen (19/01) is een theorie-examen plus een scripting-opdracht die vooraf af moet zijn; tijdens het examen pas je je eigen script aan. Daarom gaan er 6 uur van CCSA (27/12 en 31/12) naar het script, en 2 uur na het RDB- en RA-examen naar Linux.</li>
+<li>Het Linux-examen (19/01) is een theorie-examen plus een scripting-opdracht die vooraf af moet zijn; tijdens het examen pas je je eigen script aan. Het script krijgt 9 uur (27/12, 31/12 en 7/01). De theorie krijgt een eerste doorloop verspreid over december en januari (19/12, 20/12, 24/12, 9/01, 10/01 en na de examens van 12/01 en 15/01) en daarna drie herhaaldagen met de oefenvragen (16–18/01). Daarvoor gaan er 4 uur van RDB-oefenen op 9 en 10/01 naar Linux.</li>
 <li>De vaardigheidsproeven (Linux en CN4, 30/11) zijn afgelegd. Er staat dus geen proefvoorbereiding meer in de planning.</li>
 <li>De examendata komen uit het voorlopige examenrooster. CN4 is verschoven van 5/01 naar 29/01.</li>
 <li>Professionele communicatie en Windows Server I zijn al behaald. Hun examendagen (7/01 en 25/01) zijn gewone studiedagen geworden: 3 uur extra voor het Linux-script op 7/01 en 5 uur CN4 op 25/01.</li>
@@ -293,12 +293,12 @@ const P=[
 ['2026-12-16','vol','Volle studiedag',[['CCSA',4,'Eerste doorloop: H4 Bomen · p. 53–73'],['RDB',2,'Eerste doorloop: H4 DB programming · p. 53–81']]],
 ['2026-12-17','les','Laatste les, RDB-namiddag valt weg',[['CCSA',3,'Eerste doorloop: H5 Grafen t/m 5.9 · p. 74–89'],['RA',1,'Eerste doorloop: H3 vanaf 3.5 · p. 59–70']]],
 ['2026-12-18','vol','Volle studiedag',[['CCSA',4,'Eerste doorloop: rest H5 + H6 t/m 6.6 · p. 90–114'],['RA',2,'Eerste doorloop: H4 Agile · p. 71–95']]],
-['2026-12-19','wk','Weekend, extra ingepland',[['RDB',3,'Eerste doorloop: H5 Indexes, H6 Transacties, H7 DWH · p. 82–126']]],
-['2026-12-20','wk','Weekend, extra ingepland',[['CCSA',3,'Eerste doorloop: rest H6 + H7 Complexiteit · p. 115–133']]],
+['2026-12-19','wk','Weekend, extra ingepland',[['RDB',3,'Eerste doorloop: H5 Indexes, H6 Transacties, H7 DWH · p. 82–126'],['LIN',2,'Eerste doorloop: H1 Een eerste Linux-VM + begin H2 · p. 5–24']]],
+['2026-12-20','wk','Weekend, extra ingepland',[['CCSA',3,'Eerste doorloop: rest H6 + H7 Complexiteit · p. 115–133'],['LIN',2,'Eerste doorloop: rest H2 Gebruikers organiseren · p. 25–44']]],
 ['2026-12-21','blok','Blok',[['CCSA',3,'Tweede doorloop: H1–H2 · p. 4–40'],['CCSA',3,'Python: binair zoeken (iteratief + recursief), selection, insertion, merge- en bubble sort, gelinkte lijst (zoek, voegtoe, verwijder), stapel, haakjes, postfix']]],
 ['2026-12-22','blok','Blok',[['CCSA',3,'Tweede doorloop: H3–H4 · p. 41–73'],['CCSA',3,'Python: hashtabel (lineaire peiling + chaining), boom doorlopen, binaire zoekboom (zoeken, toevoegen, verwijderen), binaire hoop']]],
 ['2026-12-23','blok','Blok',[['CCSA',3,'Tweede doorloop: H5 + H6 t/m 6.5 · p. 74–108'],['CCSA',3,'Python: graaf als adjacentielijst, BFS, DFS, topologisch sorteren, kortste pad ongewogen']]],
-['2026-12-24','half','Kerstavond, halve dag',[['CCSA',3,'Tweede doorloop afronden: rest H6 + H7 · p. 109–133']]],
+['2026-12-24','half','Kerstavond, halve dag',[['CCSA',3,'Tweede doorloop afronden: rest H6 + H7 · p. 109–133'],['LIN',2,'Eerste doorloop: H4 Softwarebeheer en DHCP + webserver-deel H5 · p. 62–90']]],
 ['2026-12-25','vrij','Kerstmis, vrij',[]],
 ['2026-12-26','blok','Blok',[['RDB',5,'RDB-dag 1: H1–H4 herhalen; oefenvragen p. 23, 41–42, 52, 80–81 en oefeningen p. 48–50']]],
 ['2026-12-27','blok','Blok',[['CCSA',3,'Zwakke hoofdstukken herhalen + alle definities: p. 20, 38, 50, 71, 95–96, 120–121, 131'],['LIN',3,'Scripting-opdracht: theorie H3 (p. 45–61), 5.4–5.5 (p. 91–95), H8 (p. 115–125) + opzet script']]],
@@ -314,16 +314,16 @@ const P=[
 ['2027-01-06','blok','Examenperiode',[['RDB',5,'Derde doorloop: H1–H4 · p. 4–81']]],
 ['2027-01-07','blok','Examenperiode',[['RDB',3,'Derde doorloop H5–H7 · p. 82–126'],['LIN',3,'Scripting-opdracht afwerken en testen']]],
 ['2027-01-08','blok','Examenperiode',[['RDB',6,'Oefenen H1–H3: queries schrijven; oefenvragen p. 23, 41–42, 52; oefeningen p. 48–50']]],
-['2027-01-09','blok','Examenperiode',[['RDB',6,'Oefenen H4–H7: oefenvragen p. 80–81, 92, 108–109, 125–126']]],
-['2027-01-10','blok','Examenperiode',[['RDB',6,'Oefenexamen: alle oefenvragen opnieuw, antwoordsleutel afgedekt']]],
+['2027-01-09','blok','Examenperiode',[['RDB',4,'Oefenen H4–H7: oefenvragen p. 80–81, 92, 108–109, 125–126'],['LIN',2,'Eerste doorloop: H6 Webserver hardening + H7 Vagrant · p. 99–114']]],
+['2027-01-10','blok','Examenperiode',[['RDB',4,'Oefenexamen: alle oefenvragen opnieuw, antwoordsleutel afgedekt'],['LIN',2,'Eerste doorloop: H10 Opslagbeheer · p. 137–151']]],
 ['2027-01-11','blok','Dag voor het examen',[['RDB',4,'Lichte herhaling: definities p. 22, 40, 51, 78–79, 91, 106–107, 123–124']]],
-['2027-01-12','ex','Examen RDB',[['LIN',2,'Na het examen: theorie H1 + H2 t/m 2.2 · p. 5–24']]],
+['2027-01-12','ex','Examen RDB',[['LIN',2,'Na het examen: eerste doorloop H9 SSH en troubleshooting · p. 126–136']]],
 ['2027-01-13','blok','Examenperiode',[['RA',6,'H3–H4 herhalen (p. 53–95); oefenvragen p. 69–70, 94–95; praktijkcases p. 67–68, 89–92']]],
 ['2027-01-14','blok','Dag voor het examen',[['RA',5,'Definities p. 18–19, 50–51, 68–69, 92–94 + alle oefenvragen opnieuw, antwoordsleutel afgedekt']]],
-['2027-01-15','ex','Examen RA',[['LIN',2,'Na het examen: theorie rest H2 · p. 25–44']]],
-['2027-01-16','blok','Examenperiode',[['LIN',6,'Theorie: H3, H4, H5 · p. 45–98 (scripting-delen ken je al van het script)']]],
-['2027-01-17','blok','Examenperiode',[['LIN',6,'Theorie: H6–H10 · p. 99–151']]],
-['2027-01-18','blok','Dag voor het examen',[['LIN',5,'Theorie H11–H12 (p. 152–171) + alle definities + je script uitleggen en zelf kleine aanpassingen oefenen']]],
+['2027-01-15','ex','Examen RA',[['LIN',2,'Na het examen: eerste doorloop H11 DNS-server + H12 RAID · p. 152–171']]],
+['2027-01-16','blok','Examenperiode',[['LIN',6,'Herhalen H1–H5 (p. 5–98) + oefenvragen p. 14–15, 43–44, 60–61, 77–78, 98']]],
+['2027-01-17','blok','Examenperiode',[['LIN',6,'Herhalen H6–H10 (p. 99–151) + oefenvragen p. 108, 114, 125, 136, 151']]],
+['2027-01-18','blok','Dag voor het examen',[['LIN',6,'Herhalen H11–H12 (p. 152–171) + oefenvragen p. 163–164, 170–171 + alle definities + je script uitleggen en zelf kleine aanpassingen oefenen']]],
 ['2027-01-19','ex','Examen Linux',[]],
 ['2027-01-20','blok','Examenperiode',[['CN4',5,'Theorie: OSPFv2 en OSPFv3']]],
 ['2027-01-21','blok','Examenperiode',[['CN4',5,'Theorie: ACL\'s']]],

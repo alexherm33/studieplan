@@ -22,7 +22,7 @@ Vink een taak af door in GitHub het bestand te bewerken en `[ ]` te vervangen do
 
 > **Als een dag uitvalt:** schuif hem niet door naar morgen. Tot 5/01 gaat CCSA voor alles: laat dan eerst een RA-sessie vallen. Na 5/01 werk je de gemiste uren weg op de bufferdag van za 23/01 of op de rustdag van zo 24/01.
 
-### Theorie inhalen · 11/12 – 20/12 (39 u)
+### Theorie inhalen · 11/12 – 20/12 (43 u)
 
 - **vr 11/12** · Volle studiedag
   - [ ] CCSA · 4 u: Eerste doorloop: H1 volledig + H2 t/m 2.7 · p. 4–28
@@ -46,9 +46,11 @@ Vink een taak af door in GitHub het bestand te bewerken en `[ ]` te vervangen do
   - [ ] RA · 2 u: Eerste doorloop: H4 Agile · p. 71–95
 - **za 19/12** · Weekend, extra ingepland
   - [ ] RDB · 3 u: Eerste doorloop: H5 Indexes, H6 Transacties, H7 DWH · p. 82–126
+  - [ ] Linux · 2 u: Eerste doorloop: H1 Een eerste Linux-VM + begin H2 · p. 5–24
 - **zo 20/12** · Weekend, extra ingepland
   - [ ] CCSA · 3 u: Eerste doorloop: rest H6 + H7 Complexiteit · p. 115–133
-### Blok · 21/12 – 4/01 (67 u)
+  - [ ] Linux · 2 u: Eerste doorloop: rest H2 Gebruikers organiseren · p. 25–44
+### Blok · 21/12 – 4/01 (69 u)
 
 - **ma 21/12** · Blok
   - [ ] CCSA · 3 u: Tweede doorloop: H1–H2 · p. 4–40
@@ -61,6 +63,7 @@ Vink een taak af door in GitHub het bestand te bewerken en `[ ]` te vervangen do
   - [ ] CCSA · 3 u: Python: graaf als adjacentielijst, BFS, DFS, topologisch sorteren, kortste pad ongewogen
 - **do 24/12** · Kerstavond, halve dag
   - [ ] CCSA · 3 u: Tweede doorloop afronden: rest H6 + H7 · p. 109–133
+  - [ ] Linux · 2 u: Eerste doorloop: H4 Softwarebeheer en DHCP + webserver-deel H5 · p. 62–90
 - **vr 25/12** · Kerstmis, vrij
 - **za 26/12** · Blok
   - [ ] RDB · 5 u: RDB-dag 1: H1–H4 herhalen; oefenvragen p. 23, 41–42, 52, 80–81 en oefeningen p. 48–50
@@ -86,7 +89,7 @@ Vink een taak af door in GitHub het bestand te bewerken en `[ ]` te vervangen do
 - **ma 4/01** · Dag voor het examen
   - [ ] CCSA · 3 u: Lichte herhaling: definities en antwoordsleutels
   - [ ] CCSA · 1 u: Python: je eigen implementaties nog eens doorlezen, vroeg slapen
-### Examenperiode · 5/01 – 29/01 (101 u)
+### Examenperiode · 5/01 – 29/01 (102 u)
 
 - **di 5/01** · **Examen CCSA**
 - **wo 6/01** · Examenperiode
@@ -97,25 +100,27 @@ Vink een taak af door in GitHub het bestand te bewerken en `[ ]` te vervangen do
 - **vr 8/01** · Examenperiode
   - [ ] RDB · 6 u: Oefenen H1–H3: queries schrijven; oefenvragen p. 23, 41–42, 52; oefeningen p. 48–50
 - **za 9/01** · Examenperiode
-  - [ ] RDB · 6 u: Oefenen H4–H7: oefenvragen p. 80–81, 92, 108–109, 125–126
+  - [ ] RDB · 4 u: Oefenen H4–H7: oefenvragen p. 80–81, 92, 108–109, 125–126
+  - [ ] Linux · 2 u: Eerste doorloop: H6 Webserver hardening + H7 Vagrant · p. 99–114
 - **zo 10/01** · Examenperiode
-  - [ ] RDB · 6 u: Oefenexamen: alle oefenvragen opnieuw, antwoordsleutel afgedekt
+  - [ ] RDB · 4 u: Oefenexamen: alle oefenvragen opnieuw, antwoordsleutel afgedekt
+  - [ ] Linux · 2 u: Eerste doorloop: H10 Opslagbeheer · p. 137–151
 - **ma 11/01** · Dag voor het examen
   - [ ] RDB · 4 u: Lichte herhaling: definities p. 22, 40, 51, 78–79, 91, 106–107, 123–124
 - **di 12/01** · **Examen RDB**
-  - [ ] Linux · 2 u: Na het examen: theorie H1 + H2 t/m 2.2 · p. 5–24
+  - [ ] Linux · 2 u: Na het examen: eerste doorloop H9 SSH en troubleshooting · p. 126–136
 - **wo 13/01** · Examenperiode
   - [ ] RA · 6 u: H3–H4 herhalen (p. 53–95); oefenvragen p. 69–70, 94–95; praktijkcases p. 67–68, 89–92
 - **do 14/01** · Dag voor het examen
   - [ ] RA · 5 u: Definities p. 18–19, 50–51, 68–69, 92–94 + alle oefenvragen opnieuw, antwoordsleutel afgedekt
 - **vr 15/01** · **Examen RA**
-  - [ ] Linux · 2 u: Na het examen: theorie rest H2 · p. 25–44
+  - [ ] Linux · 2 u: Na het examen: eerste doorloop H11 DNS-server + H12 RAID · p. 152–171
 - **za 16/01** · Examenperiode
-  - [ ] Linux · 6 u: Theorie: H3, H4, H5 · p. 45–98 (scripting-delen ken je al van het script)
+  - [ ] Linux · 6 u: Herhalen H1–H5 (p. 5–98) + oefenvragen p. 14–15, 43–44, 60–61, 77–78, 98
 - **zo 17/01** · Examenperiode
-  - [ ] Linux · 6 u: Theorie: H6–H10 · p. 99–151
+  - [ ] Linux · 6 u: Herhalen H6–H10 (p. 99–151) + oefenvragen p. 108, 114, 125, 136, 151
 - **ma 18/01** · Dag voor het examen
-  - [ ] Linux · 5 u: Theorie H11–H12 (p. 152–171) + alle definities + je script uitleggen en zelf kleine aanpassingen oefenen
+  - [ ] Linux · 6 u: Herhalen H11–H12 (p. 152–171) + oefenvragen p. 163–164, 170–171 + alle definities + je script uitleggen en zelf kleine aanpassingen oefenen
 - **di 19/01** · **Examen Linux**
 - **wo 20/01** · Examenperiode
   - [ ] CN4 · 5 u: Theorie: OSPFv2 en OSPFv3
@@ -198,9 +203,9 @@ CCSA krijgt de meeste uren, ruim boven het minimum van 50. Geplande uren vanaf 1
 | Vak | Uren | |
 | --- | ---: | --- |
 | CCSA | 67 | ████████████████████ |
-| RDB | 50 | ███████████████ |
+| RDB | 46 | ██████████████ |
+| Linux | 41 | ████████████ |
 | CN4 | 36 | ███████████ |
-| Linux | 30 | █████████ |
 | RA | 24 | ███████ |
 
 ## Fasen
@@ -240,7 +245,7 @@ Gebruikt voor de proef van 30/11, en opnieuw voor het examen van 29/01.
 - Na de les werk je op maandag ongeveer 3 uur (les tot 13:30), op dinsdag ongeveer 2 uur (les tot 15:30 of 16:00) en op donderdag ongeveer 1 uur (les tot 17:45). De facultatieve studiebegeleiding op dinsdag van 12:30 tot 13:30 is niet ingepland.
 - Woensdagen en vrijdagen zijn volle studiedagen. Woensdag 11/11 (Wapenstilstand) was dat ook.
 - Door de achterstand zijn de weekends van 12–13/12 en 19–20/12 ingepland, met 3 uur per dag. In de blok en de examenperiode tellen alle dagen mee. Alleen 25/12 en 1/01 zijn helemaal vrij, en 24/12 en 31/12 zijn halve dagen.
-- Het Linux-examen (19/01) is een theorie-examen plus een scripting-opdracht die vooraf af moet zijn; tijdens het examen pas je je eigen script aan. Daarom gaan er 6 uur van CCSA (27/12 en 31/12) naar het script, en 2 uur na het RDB- en RA-examen naar Linux.
+- Het Linux-examen (19/01) is een theorie-examen plus een scripting-opdracht die vooraf af moet zijn; tijdens het examen pas je je eigen script aan. Het script krijgt 9 uur (27/12, 31/12 en 7/01). De theorie krijgt een eerste doorloop verspreid over december en januari (19/12, 20/12, 24/12, 9/01, 10/01 en na de examens van 12/01 en 15/01) en daarna drie herhaaldagen met de oefenvragen (16–18/01). Daarvoor gaan er 4 uur van RDB-oefenen op 9 en 10/01 naar Linux.
 - De vaardigheidsproeven (Linux en CN4, 30/11) zijn afgelegd. Er staat dus geen proefvoorbereiding meer in de planning.
 - De examendata komen uit het voorlopige examenrooster. CN4 is verschoven van 5/01 naar 29/01.
 - Professionele communicatie en Windows Server I zijn al behaald. Hun examendagen (7/01 en 25/01) zijn gewone studiedagen geworden: 3 uur extra voor het Linux-script op 7/01 en 5 uur CN4 op 25/01.
