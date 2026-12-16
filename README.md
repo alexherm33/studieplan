@@ -54,13 +54,13 @@ Vink een taak af door in GitHub het bestand te bewerken en `[ ]` te vervangen do
 
 - **ma 21/12** · Blok
   - [ ] CCSA · 3 u: Tweede doorloop: H1–H2 · p. 4–40
-  - [ ] CCSA · 3 u: Python: eerst de introductie-oefeningen (syntax, 10% van het examen), dan binair zoeken (iteratief + recursief), selection, insertion, merge- en bubble sort, gelinkte lijst, stapel, haakjes, postfix
+  - [ ] CCSA · 3 u: Python: de ★-introductie-oefeningen van reeks 1 t/m 4b (syntax, 10% van het examen), dan de H1-oefeningen bij de leerstof: binair zoeken, bubble sort, sorteren door selectie (zie Python-oefeningen)
 - **di 22/12** · Blok
   - [ ] CCSA · 3 u: Tweede doorloop: H3–H4 · p. 41–73
-  - [ ] CCSA · 3 u: Python: hashtabel (lineaire peiling + chaining), boom doorlopen, binaire zoekboom (zoeken, toevoegen, verwijderen), binaire hoop
+  - [ ] CCSA · 3 u: Python: de ★-introductie-oefeningen van reeks 5 t/m 7, dan bij de leerstof: stapel en wachtrij met gelinkte lijst, rekenmachine, lineaire peiling, twee som
 - **wo 23/12** · Blok
   - [ ] CCSA · 3 u: Tweede doorloop: H5 + H6 t/m 6.5 · p. 74–108
-  - [ ] CCSA · 3 u: Python: graaf als adjacentielijst, BFS, DFS, topologisch sorteren, kortste pad ongewogen
+  - [ ] CCSA · 3 u: Python: binaire hoop en woordladder (graaf als dict, BFS), daarna zelf DFS en topologisch sorteren op dezelfde graaf
 - **do 24/12** · Kerstavond, halve dag
   - [ ] CCSA · 3 u: Tweede doorloop afronden: rest H6 + H7 · p. 109–133
   - [ ] Linux · 2 u: Eerste doorloop: H4 Softwarebeheer en DHCP + webserver-deel H5 · p. 62–90
@@ -72,12 +72,12 @@ Vink een taak af door in GitHub het bestand te bewerken en `[ ]` te vervangen do
   - [ ] Linux · 3 u: Scripting-opdracht: theorie H3 (p. 45–61), 5.4–5.5 (p. 91–95), H8 (p. 115–125) + opzet script
 - **ma 28/12** · Blok
   - [ ] CCSA · 4 u: Oefenexamen 1 theorie: alle oefenvragen, antwoordsleutel afgedekt: p. 21–22, 39–40, 51–52, 72–73, 97–98, 122–123, 132–133
-  - [ ] CCSA · 2 u: Oefenexamen 1 Python: 2 algoritmes van nul schrijven, op tijd, zonder internet of AI, enkel met de Python-tutorial en zonder te kijken
+  - [ ] CCSA · 2 u: Oefenexamen 1 Python: 2 introductie-oefeningen die je nog niet maakte + 1 oefening bij de leerstof die je met hulp maakte, van nul, op tijd, enkel met de Python-tutorial; daarna de tests draaien
 - **di 29/12** · Blok
   - [ ] RA · 5 u: RA-dag: H1–H2 herhalen (p. 3–52); oefenvragen p. 19–20, 51–52
 - **wo 30/12** · Blok
   - [ ] CCSA · 3 u: Fouten uit oefenexamen 1 wegwerken: per fout de theoriepagina herlezen
-  - [ ] CCSA · 3 u: Python: Dijkstra, Prim of Kruskal, zoekmethoden uit H6 (BFS/DFS-varianten, A*)
+  - [ ] CCSA · 3 u: Python: 8-puzzel met A* (oefening bij de leerstof), daarna zelf Dijkstra op een graaf als dict
 - **do 31/12** · Oudejaarsdag, halve dag
   - [ ] Linux · 3 u: Scripting-opdracht: script bouwen
 - **vr 1/01** · Nieuwjaar, vrij
@@ -85,7 +85,7 @@ Vink een taak af door in GitHub het bestand te bewerken en `[ ]` te vervangen do
   - [ ] RDB · 5 u: RDB-dag 2: H5–H7 herhalen (p. 82–126); oefenvragen p. 92, 108–109, 125–126
 - **zo 3/01** · Blok
   - [ ] CCSA · 3 u: Oefenexamen 2 theorie: uitgewerkte oefeningen opnieuw zonder te kijken: p. 18–19, 37, 49, 65–70, 116–119
-  - [ ] CCSA · 3 u: Oefenexamen 2 Python: syntaxoefeningen + 3 algoritmes van nul, op tijd, enkel met de Python-tutorial; daarna testen met eigen invoer
+  - [ ] CCSA · 3 u: Oefenexamen 2 Python: 3 introductie-oefeningen die je nog niet maakte + woordladder of rekenmachine opnieuw van nul, op tijd, enkel met de Python-tutorial; daarna de tests draaien
 - **ma 4/01** · Dag voor het examen
   - [ ] CCSA · 3 u: Lichte herhaling: definities en antwoordsleutels
   - [ ] CCSA · 1 u: Python: je eigen implementaties nog eens doorlezen, vroeg slapen

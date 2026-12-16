@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CCSA Python-oefeningen – Studieplan januari 2027</title>
+<link rel="stylesheet" href="fonts/fonts.css">
+<style>
+:root{
+  color-scheme:light dark;
+  --bg:light-dark(#f5f7fb,#0f1320);
+  --surface:light-dark(#ffffff,#1a2030);
+  --ink:light-dark(#141a2e,#e9edf7);
+  --muted:light-dark(#5a6378,#a3adc2);
+  --line:light-dark(#dde3ef,#2c3448);
+  --soft:light-dark(#eef2f9,#222a3c);
+  --c:light-dark(#2b44c4,#8ea2ff);
+  --tint:light-dark(#dbe1fb,#283466);
+  --mid:light-dark(#b97c00,#f0b43a);
+  --midsoft:light-dark(#fcefc9,#3d3018);
+  --yes:light-dark(#1d9b4a,#5fd08a);
+  --yessoft:light-dark(#e3f5e9,#16341f);
+  --band:light-dark(#2b44c4,#2f47b8);
+  --r-sm:14px;--r-md:18px;
+  --pad:max(clamp(16px,4vw,24px),env(safe-area-inset-left),env(safe-area-inset-right));
+}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Figtree",system-ui,sans-serif;font-variant-numeric:tabular-nums;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1100px;margin:0 auto;padding:0 var(--pad)}
+:focus-visible{outline:3px solid var(--c);outline-offset:2px;border-radius:6px}
+.top{background:var(--band);color:#fff;padding:calc(18px + env(safe-area-inset-top)) 0 22px}
+.back{font-size:15px;color:#fff;opacity:.9;text-decoration:none;font-weight:700;margin-right:18px}
+.back:hover{opacity:1;text-decoration:underline}
+h1{font-size:clamp(30px,5vw,44px);line-height:1.05;font-weight:800;letter-spacing:-.02em;margin:8px 0 0}
+.top .sub{color:#fff;opacity:.9;margin:8px 0 0;max-width:70ch}
+main.wrap{margin:28px auto 56px;display:grid;gap:24px}
+.panel{background:var(--surface);border:2px solid var(--line);border-radius:var(--r-md);padding:22px 24px;box-shadow:0 8px 0 -4px var(--line)}
+.how{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px}
+@media(max-width:820px){.how{grid-template-columns:minmax(0,1fr)}}
+h2{font-size:22px;font-weight:800;margin:0 0 10px;letter-spacing:-.01em}
+.how ol{margin:0;padding-left:22px;display:grid;gap:8px;max-width:64ch}
+.how p{margin:0 0 10px;max-width:64ch}
+code{overflow-wrap:anywhere;font:14px ui-monospace,"SF Mono",Consolas,monospace;background:var(--soft);border-radius:6px;padding:1px 6px}
+.sum{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:6px}
+.sum div{background:var(--soft);border-radius:var(--r-sm);padding:14px}
+.sum b{display:block;font-size:28px;font-weight:800;line-height:1.1}
+.sum span{font-size:13px;color:var(--muted)}
+.bar{height:10px;border-radius:5px;background:var(--line);overflow:hidden;display:flex;margin-top:14px}
+.bar i{display:block;height:100%}
+.filter{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.filter button{font:inherit;font-size:14.5px;font-weight:700;border:2px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:6px 14px;cursor:pointer;min-height:40px}
+.filter button[aria-pressed=true]{background:var(--tint);border-color:var(--c)}
+.group h2{display:flex;justify-content:space-between;gap:12px;align-items:baseline;flex-wrap:wrap}
+.group h2 small{font-size:14px;font-weight:600;color:var(--muted)}
+.group .intro{margin:0 0 14px;color:var(--muted);max-width:70ch}
+.group .intro a{font-weight:700}
+.ex{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 18px;align-items:center;padding:14px 0;border-top:2px solid var(--line)}
+.ex:first-of-type{border-top:0}
+.ex h3{font-size:17px;font-weight:800;margin:0;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.ex .tag{font-size:12.5px;font-weight:800;border-radius:999px;padding:2px 10px;background:var(--tint);color:var(--c)}
+.ex .tag.day{background:var(--soft);color:var(--muted)}
+.ex p{margin:2px 0 0;color:var(--muted);font-size:15px;max-width:70ch}
+.ex .links{font-size:14.5px;font-weight:700;margin-top:4px;display:flex;gap:16px;flex-wrap:wrap}
+.ex .links a{color:var(--c)}
+.st{display:grid;grid-template-columns:repeat(3,auto);gap:6px}
+.st button{font:inherit;font-size:13.5px;font-weight:700;border:2px solid var(--line);background:var(--bg);color:var(--ink);border-radius:10px;padding:6px 10px;cursor:pointer;min-height:40px}
+.st button:hover{border-color:var(--c)}
+.st button[aria-pressed=true][data-v="0"]{background:var(--soft);border-color:var(--muted)}
+.st button[aria-pressed=true][data-v="1"]{background:var(--midsoft);border-color:var(--mid)}
+.st button[aria-pressed=true][data-v="2"]{background:var(--yessoft);border-color:var(--yes)}
+@media(max-width:640px){.ex{grid-template-columns:minmax(0,1fr)}}
+.hidden{display:none}
+.foot{font-size:14px;color:var(--muted);max-width:80ch}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="back" href="./">← Studieplan</a><a class="back" href="oefenen.html">CCSA oefenen</a>
+<h1>Python-oefeningen CCSA</h1>
+<p class="sub">Alle Python-oefeningen van je cursus op één plek, met wat je per oefening moet doen en een link naar de opgave en de modeloplossing op GitHub. Duid aan of je ze zelf kon. Je voortgang wordt alleen in deze browser bewaard.</p>
+</div></header>
+
+<main class="wrap">
+<section class="panel how">
+<div>
+<h2>Zo oefen je zoals op het examen</h2>
+<ol>
+<li>Clone beide repo's en open ze in VS Code. Volg de README van de <a href="https://github.com/HoGentTIN/CCSA-Python-introductie-oefeningen#readme">introductie-oefeningen</a> om de venv met pytest te installeren.</li>
+<li>Open het startbestand, bijvoorbeeld <code>reeks_3_lussen/getalladder.py</code>. Lees de opgave op GitHub of met <code>Ctrl+Shift+V</code> in VS Code.</li>
+<li>Zet Copilot en andere AI-hulp uit en sluit de browser, behalve de <a href="https://docs.python.org/3/tutorial/">Python-tutorial</a>. Dat is ook het enige wat je op het examen hebt.</li>
+<li>Test vanuit de hoofdmap van de repo: <code>python -m pytest reeks_3_lussen/tests/test_getalladder.py</code></li>
+<li>Kijk pas naar de modeloplossing als je tests slagen of als je echt vastzit. Zat je vast, duid dan "met hulp" aan en maak de oefening een paar dagen later opnieuw van nul.</li>
+</ol>
+</div>
+<div>
+<h2>Je voortgang</h2>
+<div class="sum"><div><b id="n2">0</b><span>zelf gelukt</span></div><div><b id="n1">0</b><span>met hulp</span></div><div><b id="n0">0</b><span>nog te doen</span></div></div>
+<div class="bar" aria-hidden="true"><i id="b2" style="background:var(--yes)"></i><i id="b1" style="background:var(--mid)"></i></div>
+<p class="foot" style="margin-top:14px">Op het examen telt de syntax 10% (oefeningen zoals de introductie-oefeningen) en een uitdagendere oefening 20% (zoals de oefeningen bij de leerstof). Geen tijd voor alles? Maak eerst de oefeningen met ★ en alle oefeningen bij de leerstof.</p>
+<div class="filter" role="group" aria-label="Toon">
+<button type="button" data-f="all" aria-pressed="true">Alles</button>
+<button type="button" data-f="star" aria-pressed="false">Enkel ★</button>
+<button type="button" data-f="todo" aria-pressed="false">Nog niet zelf gelukt</button>
+</div>
+</div>
+</section>
+<div id="groups" style="display:grid;gap:24px"></div>
+<p class="foot">De opgaven en modeloplossingen zijn van HOGENT en staan in de repo's <a href="https://github.com/HoGentTIN/CCSA-Python-introductie-oefeningen">CCSA-Python-introductie-oefeningen</a> en <a href="https://github.com/HoGentTIN/CCSA-Python-oefeningen-bij-de-leerstof">CCSA-Python-oefeningen-bij-de-leerstof</a>. Deze pagina linkt er alleen naar.</p>
+</main>
+
+<script>
+const I='https://github.com/HoGentTIN/CCSA-Python-introductie-oefeningen/blob/main/';
+const A='https://github.com/HoGentTIN/CCSA-Python-oefeningen-bij-de-leerstof/blob/main/';
+// [map, nummer_bestand, oplossing, titel, wat je doet, ster, gepland]
+const G=[
+ {t:'Reeks 1: expressies',b:I,m:'reeks_1_expressies',r:'Rekenen, input() en print(). Te lezen: "An informal introduction to Python" in de tutorial.',x:[
+  ['1_boeken','boeken','Boeken bestellen','Een vaste prijsberekening met korting en verzendkosten uitrekenen en afdrukken.',0,'21/12'],
+  ['2_som','som','Som van twee getallen','Twee getallen inlezen en hun som afdrukken.',0,'21/12'],
+  ['3_krekel','krekel','De krekel als thermometer','Een formule toepassen: tjirpjes omrekenen naar graden.',0,'21/12'],
+  ['4_pudding','pudding','The Pudding Guy','Vier getallen inlezen en kosten en verdiende mijlen berekenen.',0,'21/12'],
+  ['5_omkeren','omkeren','Volgorde omkeren','Drie getallen inlezen en in omgekeerde volgorde op één regel afdrukken.',0,'21/12'],
+  ['6_appels','appels','Appels schikken','Werken met /, // en %: verdelen en de rest bepalen.',1,'21/12'],
+  ['7_autoverhuurbedrijf','autoverhuurbedrijf','Benzineverbruik huurauto','Decimale getallen inlezen en het verbruik per 100 km berekenen.',1,'21/12']]},
+ {t:'Reeks 2: selectiestructuren',b:I,m:'reeks_2_selectiestructuren',r:'if, elif, else, and/or/not en in. Te lezen: "if Statements".',x:[
+  ['1_isbn10','isbn10','ISBN-10 nummers','Het controlecijfer van een ISBN-10 berekenen en nagaan of het klopt.',1,'21/12'],
+  ['2_bladsteenschaar','bladsteenschaar','Blad-steen-hagedis-Spock-schaar','Bepalen wie wint met een reeks voorwaarden.',0,'21/12'],
+  ['3_vierkantsvergelijking','vierkantsvergelijking','Vierkantsvergelijkingen','Met de discriminant bepalen hoeveel wortels er zijn en ze afdrukken.',0,'21/12'],
+  ['4_vierkaartenprobleem','vierkaartenprobleem','Het vierkaartenprobleem','Nagaan of de juiste kaarten aangeduid zijn.',0,'21/12'],
+  ['5_valsmunterij','valsmunterij','Valsmunterij','Uit twee wegingen afleiden welk muntstuk vals is.',0,'21/12'],
+  ['6_babysit','babysit','Babysit-uitgaven','Tijdstippen inlezen, ongeldige invoer opvangen en het bedrag berekenen.',1,'21/12'],
+  ['7_botsing','botsing','Botsende rechthoeken','Nagaan of twee rechthoeken overlappen (raken telt niet).',0,'21/12']]},
+ {t:'Reeks 3: lussen',b:I,m:'reeks_3_lussen',r:'for met range, while, geneste lussen, print met end. Te lezen: "for Statements" en "The range() Function".',x:[
+  ['1_getalladder','getalladder','Getalladder','Met twee geneste lussen een ladder 1, 12, 123 … afdrukken.',1,'21/12'],
+  ['2_kokosnoten','kokosnoten','Piraten, kokosnoten en een aap','Zoeken naar het kleinste aantal dat aan alle verdelingen voldoet.',0,'21/12'],
+  ['3_baselprobleem','baselprobleem','Het probleem van Basel','Een som met een lus benaderen en afdrukken.',0,'21/12'],
+  ['4_blackjack','blackjack','Blackjack','Kaarten inlezen met een while-lus tot je wint, verbrandt of stopt.',0,'21/12'],
+  ['5_beleefdheid','beleefdheid','Beleefde getallen','Alle schrijfwijzen als som van opeenvolgende getallen vinden.',0,'21/12'],
+  ['6_bevriendegetallen','bevriendegetallen','Bevriende getallen','Som van de delers berekenen en bevriende paren zoeken.',1,'21/12'],
+  ['7_boeketjerozen','boeketjerozen','Boeketje rozen','Met lussen de enige oplossing van een raadsel zoeken.',0,'21/12'],
+  ['8_biljarttafel','biljarttafel','Biljarttafel','De baan van een bal simuleren tot hij in een pocket valt.',0,'21/12'],
+  ['9_dedriewijzen','dedriewijzen','De drie wijzen','Drie prijzen zoeken waarvan som en product gelijk zijn.',0,'21/12']]},
+ {t:'Reeks 4: functies',b:I,m:'reeks_4_functies',r:'Zelf functies schrijven met parameters, standaardwaarden en return. Te lezen: "Defining Functions".',x:[
+  ['1_lawaaidoofheid','lawaaidoofheid','Lawaaidoofheid','Een functie die uit het geluidsniveau de maximale blootstelling berekent.',0,'21/12'],
+  ['2_bovensteboven','bovensteboven','Bovensteboven','Twee functies: is een getal bovensteboven, en wat is het volgende?',0,'21/12'],
+  ['3_bigmacindex','bigmacindex','Big Mac index','Functies voor wisselkoers en over- of onderwaardering.',0,'21/12'],
+  ['4_csom','csom','C-som','Herhaald de cijfers optellen tot er één cijfer overblijft.',1,'21/12'],
+  ['5_vigenerecodering','vigenerecodering','Vigenèrecodering','Tekst versleutelen en ontsleutelen met ord, chr en %.',0,'21/12'],
+  ['6_cijfertruukje','cijfertruukje','Cijfertruukje','Even, oneven en alle cijfers tellen en herhalen tot het patroon stopt.',0,'21/12'],
+  ['7_varkenslatijn','varkenslatijn','Varkenslatijn','Woorden omzetten met stringbewerkingen en slicing.',1,'21/12']]},
+ {t:'Reeks 4b: recursieve functies',b:I,m:'reeks_4b_recursieve_functies',r:'Een functie die zichzelf oproept, met een basisgeval.',x:[
+  ['1_hanoi','hanoi','De torens van Hanoi','Recursief alle verplaatsingen afdrukken.',0,'21/12'],
+  ['2_ggd','ggd','Grootste gemene deler','Euclides recursief: ggd(a, b) = ggd(b, a % b).',1,'21/12'],
+  ['3_fibonacci','fibonacci','Fibonaccigetallen','De recursieve definitie omzetten naar een functie.',1,'21/12']]},
+ {t:'Reeks 5: lijsten en tuples',b:I,m:'reeks_5_lijsten_en_tuples',r:'list, tuple, list comprehensions, enumerate, split en join. Te lezen: "Lists" en "More on Lists".',x:[
+  ['1_alfabetisch','alfabetisch','Alfabetisch','De woorden van een zin sorteren met split, sorted en join.',1,'22/12'],
+  ['2_driehoekvanpascal','driehoekvanpascal','Een driehoek vol kwadraten','Rijen van de driehoek van Pascal opbouwen als lijsten.',0,'22/12'],
+  ['3_zeefvaneratosthenes','zeefvaneratosthenes','Zeef van Eratosthenes','Priemgetallen vinden door veelvouden weg te strepen in een lijst.',1,'22/12'],
+  ['4_achterhoede','achterhoede','Achterhoede','De hoedenstrategie simuleren over een lijst.',0,'22/12'],
+  ['5_zigzag','zigzag','Zigzag','Nagaan of een lijst zigzag gesorteerd is en hem zo sorteren.',0,'22/12'],
+  ['6_hidato','hidato','Hidato','Een rooster (lijst van lijsten) controleren.',0,'22/12'],
+  ['7_snake','snake','Snake','In een lijst toetsen zoeken naar een dodelijke combinatie.',0,'22/12'],
+  ['8_faroshuffle','faroshuffle','Faro shuffle','Een kaartspel maken, splitsen in een tuple en afwisselend samenvoegen.',0,'22/12']]},
+ {t:'Reeks 6: dictionaries en sets',b:I,m:'reeks_6_dictionaries_en_sets',r:'dict en set: toevoegen, opzoeken, overlopen met items(). Te lezen: "Sets" en "Dictionaries".',x:[
+  ['1_woordenboek','woordenboek','Buitenaards woordenboek','Vertalingen toevoegen aan en opzoeken in een dict.',1,'22/12'],
+  ['2_isbn13','isbn13','ISBN-13','Controlecijfers nagaan en codes groeperen.',0,'22/12'],
+  ['3_akkoorden','akkoorden','Akkoorden','Akkoordnamen omzetten naar noten met een dict.',0,'22/12'],
+  ['4_autogram','autogram','Autogram','Letterfrequenties tellen in een dict en vergelijken.',0,'22/12'],
+  ['5_code39','code39','Code 39','Barcodes coderen en decoderen met een dict.',0,'22/12'],
+  ['6_dubbels','dubbels','Dubbels','Met een set dubbele getallen vinden.',1,'22/12']]},
+ {t:'Reeks 7: klassen',b:I,m:'reeks_7_klassen',r:'Een klasse met __init__, __str__ en methoden. Te lezen: "A First Look at Classes".',x:[
+  ['1_bankrekening','bankrekening','Bankrekening','Een klasse met een standaardwaarde, __str__, storten en afhalen.',1,'22/12'],
+  ['2_devijfdekaart','devijfdekaart','De vijfde kaart','Kaarten als objecten en een goocheltruc uitwerken.',0,'22/12'],
+  ['3_bifidcodering','bifidcodering','Bifidcodering','Een klasse die tekst codeert met een rooster.',0,'22/12']]},
+ {t:'Bij de leerstof: H1 zoeken en sorteren',b:A,m:'h1_zoeken_en_sorteren',alg:1,r:'Dit soort oefening lijkt het meest op de uitdagende oefening (20%).',x:[
+  ['iteratieve_versie_binair_zoeken','iteratieve_versie_binair_zoeken_oplossing','Binair zoeken (iteratief)','De cursusversie: halveren tot links = rechts, en de grenzen afdrukken.',1,'21/12'],
+  ['bubble_sort','bubble_sort_oplossing','Bubble sort','j loopt van achter naar voor; rij afdrukken per iteratie en het aantal vergelijkingen tellen.',1,'21/12'],
+  ['sorteren_door_selectie','sorteren_door_selectie_oplossing','Sorteren door selectie (vooraan)','Het kleinste element naar voren brengen in plaats van het grootste naar achteren.',1,'21/12']]},
+ {t:'Bij de leerstof: H2 gelinkte lijsten',b:A,m:'h2_gelinkte_lijsten',alg:1,r:'Werken met knopen en referenties, en een stapel als list.',x:[
+  ['stapel_met_gelinkte_lijst','stapel_met_gelinkte_lijst_oplossing','Stapel met gelinkte lijst','push, pop en peek met een top-referentie.',1,'22/12'],
+  ['wachtrij_met_gelinkte_lijst','wachtrij_met_gelinkte_lijst_oplossing','Wachtrij met gelinkte lijst','enqueue en dequeue met kop en staart, en invert door de referenties om te keren.',1,'22/12'],
+  ['rekenmachine','rekenmachine_oplossing','Rekenmachine','Infix naar postfix met een stapel, en postfix uitrekenen.',1,'22/12']]},
+ {t:'Bij de leerstof: H3 hashtabellen',b:A,m:'h3_hashtabellen',alg:1,r:'',x:[
+  ['gesloten_hashing_met_lineaire_peiling','gesloten_hashing_met_lineaire_peiling_oplossing','Gesloten hashing met lineaire peiling','add, index_of en delete met een "verwijderd"-markering.',1,'22/12'],
+  ['twee_som','twee_som_oplossing','Twee som','Eerst O(n²) met twee lussen, daarna O(n) met een dict.',1,'22/12']]},
+ {t:'Bij de leerstof: H4 bomen',b:A,m:'h4_bomen',alg:1,r:'',x:[
+  ['binaire_hoop_met_vaste_grootte','binaire_hoop_met_vaste_grootte_oplossing','Binaire hoop','insert met omhoog bubbelen en remove_min met omlaag bubbelen, in een array.',1,'23/12']]},
+ {t:'Bij de leerstof: H5 graafalgoritmes',b:A,m:'h5_graafalgoritmes',alg:1,r:'',x:[
+  ['woordladder','woordladder_oplossing','Woordladder','Een graaf als dict van sets bouwen, BFS met deque en het pad terug opbouwen.',1,'23/12']]},
+ {t:'Bij de leerstof: H6 zoekalgoritmes',b:A,m:'h6_zoekalgoritmes',alg:1,r:'',x:[
+  ['achtpuzzel_met_a_ster','achtpuzzel_met_a_ster_oplossing','8-puzzel met A*','Opvolgers, twee heuristieken, een Plan-klasse met __lt__ en A* met heapq en een gesloten lijst.',1,'30/12']]}
+];
+const KEY='ccsa-python-v1';
+let ST={};try{ST=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
+let F='all';
+const esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const id=(g,x)=>g.m+'/'+x[0];
+function render(){
+  let h='';const n=[0,0,0];
+  for(const g of G){
+    let rows='',cnt=0,ok=0;
+    for(const x of g.x){
+      const k=id(g,x),v=ST[k]||0;n[v]++;cnt++;if(v===2)ok++;
+      const show=F==='all'||(F==='star'&&x[4])||(F==='todo'&&v!==2);
+      const sol=`${g.m}/oplossingen/${x[1]}.py`;
+      const md=`${g.m}/${x[0]}.md`;
+      rows+=`<div class="ex${show?'':' hidden'}"><div><h3>${x[4]?'★ ':''}${esc(x[2])}<span class="tag day">gepland ${x[5]}</span></h3><p>${esc(x[3])}</p><div class="links"><a href="${g.b+md}" target="_blank" rel="noopener">Opgave</a><a href="${g.b+sol}" target="_blank" rel="noopener">Modeloplossing</a></div></div>
+<div class="st" role="group" aria-label="Status van ${esc(x[2])}">${['Nog niet','Met hulp','Zelf gelukt'].map((l,i)=>`<button type="button" data-k="${k}" data-v="${i}" aria-pressed="${v===i}">${l}</button>`).join('')}</div></div>`;
+    }
+    h+=`<section class="panel group"><h2>${esc(g.t)}<small>${ok} van ${cnt} zelf gelukt</small></h2>${g.r?`<p class="intro">${esc(g.r)}</p>`:''}${rows}</section>`;
+  }
+  document.getElementById('groups').innerHTML=h;
+  const tot=n[0]+n[1]+n[2];
+  for(let i=0;i<3;i++)document.getElementById('n'+i).textContent=n[i];
+  document.getElementById('b2').style.width=(100*n[2]/tot)+'%';
+  document.getElementById('b1').style.width=(100*n[1]/tot)+'%';
+}
+document.getElementById('groups').addEventListener('click',e=>{
+  const b=e.target.closest('button[data-k]');if(!b)return;
+  const v=+b.dataset.v;if(v)ST[b.dataset.k]=v;else delete ST[b.dataset.k];
+  try{localStorage.setItem(KEY,JSON.stringify(ST))}catch(e){}
+  render();
+});
+document.querySelector('.filter').addEventListener('click',e=>{
+  const b=e.target.closest('button[data-f]');if(!b)return;F=b.dataset.f;
+  document.querySelectorAll('.filter button').forEach(x=>x.setAttribute('aria-pressed',x===b));
+  render();
+});
+render();
+</script>
+</body>
+</html>
