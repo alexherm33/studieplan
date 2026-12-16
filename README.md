@@ -54,7 +54,7 @@ Vink een taak af door in GitHub het bestand te bewerken en `[ ]` te vervangen do
 
 - **ma 21/12** · Blok
   - [ ] CCSA · 3 u: Tweede doorloop: H1–H2 · p. 4–40
-  - [ ] CCSA · 3 u: Python: binair zoeken (iteratief + recursief), selection, insertion, merge- en bubble sort, gelinkte lijst (zoek, voegtoe, verwijder), stapel, haakjes, postfix
+  - [ ] CCSA · 3 u: Python: eerst de introductie-oefeningen (syntax, 10% van het examen), dan binair zoeken (iteratief + recursief), selection, insertion, merge- en bubble sort, gelinkte lijst, stapel, haakjes, postfix
 - **di 22/12** · Blok
   - [ ] CCSA · 3 u: Tweede doorloop: H3–H4 · p. 41–73
   - [ ] CCSA · 3 u: Python: hashtabel (lineaire peiling + chaining), boom doorlopen, binaire zoekboom (zoeken, toevoegen, verwijderen), binaire hoop
@@ -72,7 +72,7 @@ Vink een taak af door in GitHub het bestand te bewerken en `[ ]` te vervangen do
   - [ ] Linux · 3 u: Scripting-opdracht: theorie H3 (p. 45–61), 5.4–5.5 (p. 91–95), H8 (p. 115–125) + opzet script
 - **ma 28/12** · Blok
   - [ ] CCSA · 4 u: Oefenexamen 1 theorie: alle oefenvragen, antwoordsleutel afgedekt: p. 21–22, 39–40, 51–52, 72–73, 97–98, 122–123, 132–133
-  - [ ] CCSA · 2 u: Oefenexamen 1 Python: 2 algoritmes van nul schrijven, op tijd en zonder te kijken
+  - [ ] CCSA · 2 u: Oefenexamen 1 Python: 2 algoritmes van nul schrijven, op tijd, zonder internet of AI, enkel met de Python-tutorial en zonder te kijken
 - **di 29/12** · Blok
   - [ ] RA · 5 u: RA-dag: H1–H2 herhalen (p. 3–52); oefenvragen p. 19–20, 51–52
 - **wo 30/12** · Blok
@@ -85,7 +85,7 @@ Vink een taak af door in GitHub het bestand te bewerken en `[ ]` te vervangen do
   - [ ] RDB · 5 u: RDB-dag 2: H5–H7 herhalen (p. 82–126); oefenvragen p. 92, 108–109, 125–126
 - **zo 3/01** · Blok
   - [ ] CCSA · 3 u: Oefenexamen 2 theorie: uitgewerkte oefeningen opnieuw zonder te kijken: p. 18–19, 37, 49, 65–70, 116–119
-  - [ ] CCSA · 3 u: Oefenexamen 2 Python: 3 algoritmes van nul, op tijd; daarna testen met eigen invoer
+  - [ ] CCSA · 3 u: Oefenexamen 2 Python: syntaxoefeningen + 3 algoritmes van nul, op tijd, enkel met de Python-tutorial; daarna testen met eigen invoer
 - **ma 4/01** · Dag voor het examen
   - [ ] CCSA · 3 u: Lichte herhaling: definities en antwoordsleutels
   - [ ] CCSA · 1 u: Python: je eigen implementaties nog eens doorlezen, vroeg slapen
@@ -250,7 +250,7 @@ Gebruikt voor de proef van 30/11, en opnieuw voor het examen van 29/01.
 - De examendata komen uit het voorlopige examenrooster. CN4 is verschoven van 5/01 naar 29/01.
 - Professionele communicatie en Windows Server I zijn al behaald. Hun examendagen (7/01 en 25/01) zijn gewone studiedagen geworden: 3 uur extra voor het Linux-script op 7/01 en 5 uur CN4 op 25/01.
 - CCSA en RDB hebben elk twee sessies (12:30–14:30 en 15:00–17:00). Kijk na welke van jou is.
-- 30% van de punten voor CCSA staat op Python-oefeningen: de pseudocode uit de studiegids zelf implementeren. Daarom gaat ongeveer 18 van de 67 CCSA-uren naar Python, verspreid over de blok.
+- Het CCSA-examen (5/01) heeft twee delen, allebei gesloten boek in Ans met Schoolyear op je eigen laptop. Deel 1 (70%) bevraagt de theorie aan de hand van oefeningen: algoritmes toepassen en begrippen begrijpen, met enkel kladpapier. Deel 2 (30%) is Python, met enkel de Python-tutorial in Ans: 10% syntaxoefeningen zoals de introductie-oefeningen, en 20% een uitdagendere oefening die algoritme-inzicht met Python combineert. Daarom gaat ongeveer 18 van de 67 CCSA-uren naar Python, en oefen je zonder IDE-hulp of internet.
 - CCSA is het grootste vak en vraagt minstens 50 uur. Omdat het het eerste examen is, neemt het bijna de hele blok in.
 
 ---

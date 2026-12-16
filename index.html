@@ -267,7 +267,7 @@ footer{padding:48px 0 56px;color:var(--muted);font-size:14px}
 <li>De examendata komen uit het voorlopige examenrooster. CN4 is verschoven van 5/01 naar 29/01.</li>
 <li>Professionele communicatie en Windows Server I zijn al behaald. Hun examendagen (7/01 en 25/01) zijn gewone studiedagen geworden: 3 uur extra voor het Linux-script op 7/01 en 5 uur CN4 op 25/01.</li>
 <li>CCSA en RDB hebben elk twee sessies (12:30–14:30 en 15:00–17:00). Kijk na welke van jou is.</li>
-<li>30% van de punten voor CCSA staat op Python-oefeningen: de pseudocode uit de studiegids zelf implementeren. Daarom gaat ongeveer 18 van de 67 CCSA-uren naar Python, verspreid over de blok.</li>
+<li>Het CCSA-examen (5/01) heeft twee delen, allebei gesloten boek in Ans met Schoolyear op je eigen laptop. Deel 1 (70%) bevraagt de theorie aan de hand van oefeningen: algoritmes toepassen en begrippen begrijpen, met enkel kladpapier. Deel 2 (30%) is Python, met enkel de Python-tutorial in Ans: 10% syntaxoefeningen zoals de introductie-oefeningen, en 20% een uitdagendere oefening die algoritme-inzicht met Python combineert. Daarom gaat ongeveer 18 van de 67 CCSA-uren naar Python, en oefen je zonder IDE-hulp of internet.</li>
 <li>CCSA is het grootste vak en vraagt minstens 50 uur. Omdat het het eerste examen is, neemt het bijna de hele blok in.</li>
 </ul>
 <p><button id="reset" type="button">Alle vinkjes wissen</button></p>
@@ -295,20 +295,20 @@ const P=[
 ['2026-12-18','vol','Volle studiedag',[['CCSA',4,'Eerste doorloop: rest H5 + H6 t/m 6.6 · p. 90–114'],['RA',2,'Eerste doorloop: H4 Agile · p. 71–95']]],
 ['2026-12-19','wk','Weekend, extra ingepland',[['RDB',3,'Eerste doorloop: H5 Indexes, H6 Transacties, H7 DWH · p. 82–126'],['LIN',2,'Eerste doorloop: H1 Een eerste Linux-VM + begin H2 · p. 5–24']]],
 ['2026-12-20','wk','Weekend, extra ingepland',[['CCSA',3,'Eerste doorloop: rest H6 + H7 Complexiteit · p. 115–133'],['LIN',2,'Eerste doorloop: rest H2 Gebruikers organiseren · p. 25–44']]],
-['2026-12-21','blok','Blok',[['CCSA',3,'Tweede doorloop: H1–H2 · p. 4–40'],['CCSA',3,'Python: binair zoeken (iteratief + recursief), selection, insertion, merge- en bubble sort, gelinkte lijst (zoek, voegtoe, verwijder), stapel, haakjes, postfix']]],
+['2026-12-21','blok','Blok',[['CCSA',3,'Tweede doorloop: H1–H2 · p. 4–40'],['CCSA',3,'Python: eerst de introductie-oefeningen (syntax, 10% van het examen), dan binair zoeken (iteratief + recursief), selection, insertion, merge- en bubble sort, gelinkte lijst, stapel, haakjes, postfix']]],
 ['2026-12-22','blok','Blok',[['CCSA',3,'Tweede doorloop: H3–H4 · p. 41–73'],['CCSA',3,'Python: hashtabel (lineaire peiling + chaining), boom doorlopen, binaire zoekboom (zoeken, toevoegen, verwijderen), binaire hoop']]],
 ['2026-12-23','blok','Blok',[['CCSA',3,'Tweede doorloop: H5 + H6 t/m 6.5 · p. 74–108'],['CCSA',3,'Python: graaf als adjacentielijst, BFS, DFS, topologisch sorteren, kortste pad ongewogen']]],
 ['2026-12-24','half','Kerstavond, halve dag',[['CCSA',3,'Tweede doorloop afronden: rest H6 + H7 · p. 109–133'],['LIN',2,'Eerste doorloop: H4 Softwarebeheer en DHCP + webserver-deel H5 · p. 62–90']]],
 ['2026-12-25','vrij','Kerstmis, vrij',[]],
 ['2026-12-26','blok','Blok',[['RDB',5,'RDB-dag 1: H1–H4 herhalen; oefenvragen p. 23, 41–42, 52, 80–81 en oefeningen p. 48–50']]],
 ['2026-12-27','blok','Blok',[['CCSA',3,'Zwakke hoofdstukken herhalen + alle definities: p. 20, 38, 50, 71, 95–96, 120–121, 131'],['LIN',3,'Scripting-opdracht: theorie H3 (p. 45–61), 5.4–5.5 (p. 91–95), H8 (p. 115–125) + opzet script']]],
-['2026-12-28','blok','Blok',[['CCSA',4,'Oefenexamen 1 theorie: alle oefenvragen, antwoordsleutel afgedekt: p. 21–22, 39–40, 51–52, 72–73, 97–98, 122–123, 132–133'],['CCSA',2,'Oefenexamen 1 Python: 2 algoritmes van nul schrijven, op tijd en zonder te kijken']]],
+['2026-12-28','blok','Blok',[['CCSA',4,'Oefenexamen 1 theorie: alle oefenvragen, antwoordsleutel afgedekt: p. 21–22, 39–40, 51–52, 72–73, 97–98, 122–123, 132–133'],['CCSA',2,'Oefenexamen 1 Python: 2 algoritmes van nul schrijven, op tijd, zonder internet of AI, enkel met de Python-tutorial en zonder te kijken']]],
 ['2026-12-29','blok','Blok',[['RA',5,'RA-dag: H1–H2 herhalen (p. 3–52); oefenvragen p. 19–20, 51–52']]],
 ['2026-12-30','blok','Blok',[['CCSA',3,'Fouten uit oefenexamen 1 wegwerken: per fout de theoriepagina herlezen'],['CCSA',3,'Python: Dijkstra, Prim of Kruskal, zoekmethoden uit H6 (BFS/DFS-varianten, A*)']]],
 ['2026-12-31','half','Oudejaarsdag, halve dag',[['LIN',3,'Scripting-opdracht: script bouwen']]],
 ['2027-01-01','vrij','Nieuwjaar, vrij',[]],
 ['2027-01-02','blok','Blok',[['RDB',5,'RDB-dag 2: H5–H7 herhalen (p. 82–126); oefenvragen p. 92, 108–109, 125–126']]],
-['2027-01-03','blok','Blok',[['CCSA',3,'Oefenexamen 2 theorie: uitgewerkte oefeningen opnieuw zonder te kijken: p. 18–19, 37, 49, 65–70, 116–119'],['CCSA',3,'Oefenexamen 2 Python: 3 algoritmes van nul, op tijd; daarna testen met eigen invoer']]],
+['2027-01-03','blok','Blok',[['CCSA',3,'Oefenexamen 2 theorie: uitgewerkte oefeningen opnieuw zonder te kijken: p. 18–19, 37, 49, 65–70, 116–119'],['CCSA',3,'Oefenexamen 2 Python: syntaxoefeningen + 3 algoritmes van nul, op tijd, enkel met de Python-tutorial; daarna testen met eigen invoer']]],
 ['2027-01-04','blok','Dag voor het examen',[['CCSA',3,'Lichte herhaling: definities en antwoordsleutels'],['CCSA',1,'Python: je eigen implementaties nog eens doorlezen, vroeg slapen']]],
 ['2027-01-05','ex','Examen CCSA',[]],
 ['2027-01-06','blok','Examenperiode',[['RDB',5,'Derde doorloop: H1–H4 · p. 4–81']]],
